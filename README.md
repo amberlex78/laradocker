@@ -68,6 +68,12 @@ make phpstan         # запустити PHPStan (статичний аналі
 make composer CMD="-V"
 make artisan CMD="about"
 make npm CMD="run build"
+
+# Оновити Composer-залежності та composer.lock
+make composer CMD="update"
+
+# Оновити npm-залежності та package-lock.json
+make npm CMD="update"
 ```
 
 ## Що ви хочете зробити?
