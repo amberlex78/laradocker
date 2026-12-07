@@ -30,6 +30,9 @@ storage/framework/sessions/
 storage/framework/views/
 docker/nginx/logs/
 
+/docker/nginx/host/**
+!/docker/nginx/host/**/*.example
+
 # Editor and OS files.
 .DS_Store
 .idea/
