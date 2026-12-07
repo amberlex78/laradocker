@@ -13,6 +13,8 @@
 !/docker/nginx/certs/cloudflare/
 /docker/nginx/certs/cloudflare/*
 !/docker/nginx/certs/cloudflare/.gitkeep
+/docker/nginx/host/**
+!/docker/nginx/host/**/*.example
 /vendor
 .env
 .env.prod
